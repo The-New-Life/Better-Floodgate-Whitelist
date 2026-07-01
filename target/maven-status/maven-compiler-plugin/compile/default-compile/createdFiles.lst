@@ -1,0 +1,6 @@
+com\testnalpaca\betterfloodgatewhitelist\managers\PluginManager.class
+com\testnalpaca\betterfloodgatewhitelist\BetterFloodgateWhitelist$OperationResult.class
+com\testnalpaca\betterfloodgatewhitelist\listeners\PlayerListener.class
+com\testnalpaca\betterfloodgatewhitelist\BetterFloodgateWhitelist$WhitelistEntry.class
+com\testnalpaca\betterfloodgatewhitelist\utils\Utils.class
+com\testnalpaca\betterfloodgatewhitelist\BetterFloodgateWhitelist.class

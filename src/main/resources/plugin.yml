@@ -1,0 +1,18 @@
+main: com.testnalpaca.betterfloodgatewhitelist.BetterFloodgateWhitelist
+version: 1.0.0
+name: BetterFloodgateWhitelist
+author: TestnAlpaca
+api-version: 1.21
+softdepend: [Floodgate]
+permissions:
+  betterfloodgatewhitelist.add:
+    description: Allows use of /bfw add
+    default: op
+  betterfloodgatewhitelist.remove:
+    description: Allows use of /bfw remove
+    default: op
+commands:
+  betterfloodgatewhitelist:
+    description: Manage Floodgate whitelist entries
+    aliases: [bfw]
+    usage: /<command> <add|remove> <player_name>
